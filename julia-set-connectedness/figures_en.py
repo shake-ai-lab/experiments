@@ -87,9 +87,10 @@ print("fig2", flush=True)
 samples = [
     (complex(-0.123, 0.745), "Douady rabbit\nc = -0.123+0.745i", "inside"),
     (complex(-1.0, 0.0), "Basilica\nc = -1", "inside"),
+    # 2026-11-23 fix: 0.3+0.5i is inside M (bounded) and -0.75+0.11i is outside (escapes at 28); restore the published layout
+    (complex(0.3, 0.5), "Swollen shape\nc = 0.3+0.5i", "inside"),
     (complex(0.0, 1.0), "Dendrite\nc = i", "on the boundary of"),
-    (complex(-0.75, 0.11), "Tailed shape\nc = -0.75+0.11i", "inside"),
-    (complex(0.3, 0.5), "Scattered dust\nc = 0.3+0.5i", "outside"),
+    (complex(-0.4, 0.6), "Scattered dust\nc = -0.4+0.6i", "outside"),
     (complex(-0.8, 0.4), "Scattered dust\nc = -0.8+0.4i", "outside"),
 ]
 fig, axes = plt.subplots(2, 3, figsize=(12.4, 8.9))

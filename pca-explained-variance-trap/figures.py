@@ -41,7 +41,7 @@ for ax, v, ratio, acc, label in [
     ax.tick_params(labelsize=13)
     ax.legend(fontsize=14)
 fig.tight_layout()
-fig.savefig("hero.png", dpi=115)
+fig.savefig("0.png", dpi=115)
 plt.close(fig)
 
 # ---------------------------------------------------------------- fig1

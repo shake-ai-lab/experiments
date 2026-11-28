@@ -56,7 +56,7 @@ for ax, name in zip(axes.ravel(), ORDER[:6]):
     )
 fig.suptitle("標本サイズ n = 30 の標本平均。青線が正規分布", fontsize=18, y=0.985)
 fig.tight_layout(rect=(0, 0, 1, 0.95))
-fig.savefig("hero.png", dpi=115)
+fig.savefig("0.png", dpi=115)
 plt.close(fig)
 
 # ---------------------------------------------------------------- fig1
